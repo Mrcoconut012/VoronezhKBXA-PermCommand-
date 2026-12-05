@@ -1,0 +1,158 @@
+{
+  "project": "VR_Space_Museum",
+  "language": "Russian",
+  "speaker": "Ryan",
+  "instruction": "Speak in Russian with a futuristic synthetic AI voice. Use a calm, emotionless, precise and mechanical delivery. Maintain a steady rhythm, slightly lower pitch, clearly articulated words and consistent intonation. Sound like an advanced spaceship computer. Avoid human-like emotional expression.",
+  "output_format": "wav",
+  "output_root": "MuseumAudio",
+  "groups": [
+    {
+      "folder": "General",
+      "items": [
+        {
+          "key": "greet",
+          "filename": "greet.wav",
+          "text": "Здравствуйте. Я помогу вам пройти экспозицию. Я расскажу о каждом экспонате, отвечу на вопросы и подскажу, что можно потрогать."
+        },
+        {
+          "key": "help_menu",
+          "filename": "help_menu.wav",
+          "text": "Если хотите задать вопрос, выберите его в меню. Чтобы вернуться к экскурсии, нажмите кнопку «Продолжить»."
+        },
+        {
+          "key": "pause",
+          "filename": "pause.wav",
+          "text": "Экскурсия на паузе. Чтобы начать заново, выберите «Перезапуск»."
+        },
+        {
+          "key": "unknown",
+          "filename": "unknown.wav",
+          "text": "Об этом я пока не могу рассказать. Попробуйте спросить о двигателе, ракете или полёте."
+        },
+        {
+          "key": "collected",
+          "filename": "collected.wav",
+          "text": "Предмет добавлен в вашу коллекцию."
+        }
+      ]
+    },
+    {
+      "folder": "Sputnik1",
+      "items": [
+        {
+          "key": "sputnik1_intro",
+          "filename": "sputnik1_intro.wav",
+          "text": "Перед вами Спутник первый. Четвёртого октября тысяча девятьсот пятьдесят седьмого года он стал первым искусственным спутником Земли. Сфера диаметром пятьдесят восемь сантиметров, четыре антенны. За один виток по орбите он делал около девяноста шести минут. Его радиосигнал слышали радиолюбители по всему миру."
+        },
+        {
+          "key": "sputnik1_q_antenna",
+          "filename": "sputnik1_q_antenna.wav",
+          "text": "Зачем нужны антенны? Антенны передавали радиосигнал на Землю. Их длина помогала настроить частоту приёма."
+        },
+        {
+          "key": "sputnik1_q_beep",
+          "filename": "sputnik1_q_beep.wav",
+          "text": "Что такое «бип, бип»? Так звучал сигнал передатчика. По нему можно было отследить спутник. Если сигнал слышен, значит, аппарат работает на орбите."
+        },
+        {
+          "key": "sputnik1_q_why",
+          "filename": "sputnik1_q_why.wav",
+          "text": "Почему это было важно? Спутник показал, что человечество может выводить аппараты на орбиту. Так началась эпоха космических исследований."
+        },
+        {
+          "key": "sputnik1_pickup",
+          "filename": "sputnik1_pickup.wav",
+          "text": "Здесь установлены передатчик и батарея. Аппарат весил около восьмидесяти четырёх килограммов."
+        },
+        {
+          "key": "sputnik1_signal",
+          "filename": "sputnik1_signal.wav",
+          "text": "Так звучал сигнал спутника. Слушайте внимательно."
+        },
+        {
+          "key": "sputnik1_finish",
+          "filename": "sputnik1_finish.wav",
+          "text": "Антенна Спутника добавлена в вашу коллекцию."
+        }
+      ]
+    },
+    {
+      "folder": "Gagarin",
+      "items": [
+        {
+          "key": "gagarin_intro",
+          "filename": "gagarin_intro.wav",
+          "text": "Перед вами Юрий Гагарин. Двенадцатого апреля тысяча девятьсот шестьдесят первого года он стал первым человеком, совершившим полёт в космос. Корабль Восток первый облетел Землю за сто восемь минут. Гагарин благополучно вернулся на Землю, и его полёт объединил людей по всему миру."
+        },
+        {
+          "key": "gagarin_q_duration",
+          "filename": "gagarin_q_duration.wav",
+          "text": "Полёт длился сто восемь минут. За это время корабль совершил один оборот вокруг Земли."
+        },
+        {
+          "key": "gagarin_q_return",
+          "filename": "gagarin_q_return.wav",
+          "text": "Как Гагарин вернулся на Землю? Спускаемый аппарат отделился от служебного модуля. На небольшой высоте Гагарин катапультировался и приземлился на парашюте."
+        },
+        {
+          "key": "gagarin_q_importance",
+          "filename": "gagarin_q_importance.wav",
+          "text": "Это был первый полёт человека в космос. Он доказал, что человек может работать в космосе."
+        },
+        {
+          "key": "gagarin_timeline_touch",
+          "filename": "gagarin_timeline_touch.wav",
+          "text": "Проведите пальцем по шкале, чтобы увидеть каждый этап полёта: старт, выход на орбиту и возвращение."
+        },
+        {
+          "key": "gagarin_timeline_done",
+          "filename": "gagarin_timeline_done.wav",
+          "text": "Вы прошли весь путь Гагарина, от старта до приземления."
+        },
+        {
+          "key": "gagarin_finish",
+          "filename": "gagarin_finish.wav",
+          "text": "Бортовой журнал добавлен в вашу коллекцию."
+        }
+      ]
+    },
+    {
+      "folder": "VostokRocket",
+      "items": [
+        {
+          "key": "vostok_rocket_intro",
+          "filename": "vostok_rocket_intro.wav",
+          "text": "Перед вами ракета-носитель Восток первый. Она состоит из нескольких ступеней. Первая ступень включает четыре боковых блока, которые работают одновременно. Центральный блок образует вторую ступень. Над ними находится головной обтекатель, который защищает корабль при прохождении плотных слоёв атмосферы."
+        },
+        {
+          "key": "vostok_rocket_q_stages",
+          "filename": "vostok_rocket_q_stages.wav",
+          "text": "Зачем нужны ступени? Каждая ступень работает, пока есть топливо, а потом отделяется. Так ракета становится легче и поднимается выше."
+        },
+        {
+          "key": "vostok_rocket_q_fairing",
+          "filename": "vostok_rocket_q_fairing.wav",
+          "text": "Что такое головной обтекатель? Это защитная оболочка на верхушке ракеты. Она защищает корабль от нагрузок и нагрева при старте."
+        },
+        {
+          "key": "vostok_rocket_q_separate",
+          "filename": "vostok_rocket_q_separate.wav",
+          "text": "Зачем блоки отделяются? Пустые ступени отбрасываются, и оставшейся части хватает топлива, чтобы выйти на орбиту."
+        },
+        {
+          "key": "vostok_rocket_explode",
+          "filename": "vostok_rocket_explode.wav",
+          "text": "Ракета разобрана. Части отошли друг от друга. Соберите их обратно на полупрозрачные места."
+        },
+        {
+          "key": "vostok_rocket_assembled",
+          "filename": "vostok_rocket_assembled.wav",
+          "text": "Ракета собрана. Теперь можно подготовить запуск."
+        },
+        {
+          "key": "vostok_rocket_part_wrong",
+          "filename": "vostok_rocket_part_wrong.wav",
+          "text": "Эта деталь стоит не на своём месте. Ориентируйтесь на полупрозрачный контур."
+        },
+        {
+          "key":
