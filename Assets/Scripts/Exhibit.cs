@@ -4,49 +4,34 @@ using UnityEngine.Events;
 
 public class Exhibit : MonoBehaviour
 {
-    public string exhibitId;          // "sputnik1", "rd0109", ...
-    public string collectionItemId;   // "antenna_sputnik", ...
+    public string exhibitId;
+    public string collectionItemId;
+    public string finishKey;                 // например GuideKeys.Sputnik1Finish
     public List<string> requiredSteps = new();
     public UnityEvent onCompleted;
-    public Transform guideStop;       // точка, куда подходит робот
+    public Transform guideStop;
+    public List<string> questionKeys = new();
+    public List<string> questionLabels = new();   // необязательные подписи, по порядку вопросов
 
     readonly HashSet<string> done = new();
+
     public bool IsCompleted { get; private set; }
 
     public bool IsStepDone(string step) => done.Contains(step);
 
+    public bool CanTakeStep(string step) =>
+        !IsCompleted && requiredSteps.Contains(step) && !done.Contains(step);
+
     public void CompleteStep(string step)
     {
-        if (IsCompleted || !requiredSteps.Contains(step)) return;
-        if (!done.Add(step)) return;
+        if (!CanTakeStep(step)) return;
+        done.Add(step);
 
-        GuideRobot.Instance?.Say(exhibitId + "_step");   // короткая реакция на шаг
+        if (done.Count < requiredSteps.Count) return;
 
-        if (done.Count == requiredSteps.Count)
-        {
-            IsCompleted = true;
-            CollectionManager.Instance.Add(collectionItemId);
-            GuideRobot.Instance?.Say(exhibitId + "_finish");
-            onCompleted?.Invoke();                       // подсветка, анимация
-        }
+        IsCompleted = true;
+        CollectionManager.Instance?.Add(collectionItemId);
+        GuideRobot.Instance?.Say(finishKey);
+        onCompleted?.Invoke();
     }
-}
-
-public class CollectionManager : MonoBehaviour
-{
-    public static CollectionManager Instance { get; private set; }
-    public int totalItems = 6;
-
-    readonly HashSet<string> items = new();
-    public System.Action<string> ItemAdded;
-
-    void Awake() => Instance = this;
-
-    public void Add(string id)
-    {
-        if (items.Add(id)) ItemAdded?.Invoke(id);
-    }
-
-    public bool IsAllCollected => items.Count >= totalItems;
-    public int Count => items.Count;
 }

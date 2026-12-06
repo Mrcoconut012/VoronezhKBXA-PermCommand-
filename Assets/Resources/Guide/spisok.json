@@ -33,6 +33,11 @@
           "key": "collected",
           "filename": "collected.wav",
           "text": "Предмет добавлен в вашу коллекцию."
+        },
+        {
+          "key": "game_finished",
+          "filename": "game_finished.wav",
+          "text": "Экскурсия завершена. Вы собрали все предметы и получили все достижения. Благодарю за посещение музея."
         }
       ]
     },
@@ -70,6 +75,21 @@
           "text": "Так звучал сигнал спутника. Слушайте внимательно."
         },
         {
+          "key": "sputnik1_placed",
+          "filename": "sputnik1_placed.wav",
+          "text": "Спутник выведен на орбиту. Теперь он движется по виткам вокруг Земли."
+        },
+        {
+          "key": "sputnik1_part_wrong",
+          "filename": "sputnik1_part_wrong.wav",
+          "text": "Спутник стоит не на орбите. Поднесите его к полупрозрачному месту над Землёй."
+        },
+        {
+          "key": "sputnik1_not_ready",
+          "filename": "sputnik1_not_ready.wav",
+          "text": "Сначала выведите спутник на орбиту."
+        },
+        {
           "key": "sputnik1_finish",
           "filename": "sputnik1_finish.wav",
           "text": "Антенна Спутника добавлена в вашу коллекцию."
@@ -77,42 +97,52 @@
       ]
     },
     {
-      "folder": "Gagarin",
+      "folder": "Spacesuit",
       "items": [
         {
-          "key": "gagarin_intro",
-          "filename": "gagarin_intro.wav",
-          "text": "Перед вами Юрий Гагарин. Двенадцатого апреля тысяча девятьсот шестьдесят первого года он стал первым человеком, совершившим полёт в космос. Корабль Восток первый облетел Землю за сто восемь минут. Гагарин благополучно вернулся на Землю, и его полёт объединил людей по всему миру."
+          "key": "spacesuit_intro",
+          "filename": "spacesuit_intro.wav",
+          "text": "Перед вами скафандр «Сокол». В таком скафандре Юрий Гагарин поднялся в космос на корабле «Восток первый» двенадцатого апреля тысяча девятьсот шестьдесят первого года. Скафандр защищал космонавта при старте, в полёте и при спуске. Проведите пальцем по шкале полёта, чтобы увидеть его этапы."
         },
         {
-          "key": "gagarin_q_duration",
-          "filename": "gagarin_q_duration.wav",
-          "text": "Полёт длился сто восемь минут. За это время корабль совершил один оборот вокруг Земли."
+          "key": "spacesuit_q_why",
+          "filename": "spacesuit_q_why.wav",
+          "text": "Зачем нужен скафандр? Он защищает космонавта от потери герметичности и перепадов давления. Внутри поддерживается давление и подаётся кислород."
         },
         {
-          "key": "gagarin_q_return",
-          "filename": "gagarin_q_return.wav",
-          "text": "Как Гагарин вернулся на Землю? Спускаемый аппарат отделился от служебного модуля. На небольшой высоте Гагарин катапультировался и приземлился на парашюте."
+          "key": "spacesuit_q_flight",
+          "filename": "spacesuit_q_flight.wav",
+          "text": "Был ли Гагарин в скафандре во время полёта? Да. Скафандр был частью системы жизнеобеспечения на всём протяжении полёта."
         },
         {
-          "key": "gagarin_q_importance",
-          "filename": "gagarin_q_importance.wav",
-          "text": "Это был первый полёт человека в космос. Он доказал, что человек может работать в космосе."
+          "key": "spacesuit_q_return",
+          "filename": "spacesuit_q_return.wav",
+          "text": "Как Гагарин вернулся на Землю? На небольшой высоте он катапультировался из спускаемого аппарата и приземлился на парашюте в скафандре."
         },
         {
-          "key": "gagarin_timeline_touch",
-          "filename": "gagarin_timeline_touch.wav",
-          "text": "Проведите пальцем по шкале, чтобы увидеть каждый этап полёта: старт, выход на орбиту и возвращение."
+          "key": "spacesuit_timeline_start",
+          "filename": "spacesuit_timeline_start.wav",
+          "text": "Старт. Ракета-носитель поднимает корабль. Космонавт в скафандре начинает путь к орбите."
         },
         {
-          "key": "gagarin_timeline_done",
-          "filename": "gagarin_timeline_done.wav",
-          "text": "Вы прошли весь путь Гагарина, от старта до приземления."
+          "key": "spacesuit_timeline_orbit",
+          "filename": "spacesuit_timeline_orbit.wav",
+          "text": "Выход на орбиту. Корабль движется вокруг Земли и совершает полный виток за сто восемь минут."
         },
         {
-          "key": "gagarin_finish",
-          "filename": "gagarin_finish.wav",
-          "text": "Бортовой журнал добавлен в вашу коллекцию."
+          "key": "spacesuit_timeline_done",
+          "filename": "spacesuit_timeline_done.wav",
+          "text": "Вы прошли весь путь полёта, от старта до приземления."
+        },
+        {
+          "key": "spacesuit_timeline_not_ready",
+          "filename": "spacesuit_timeline_not_ready.wav",
+          "text": "Сначала отметьте предыдущий этап полёта."
+        },
+        {
+          "key": "spacesuit_finish",
+          "filename": "spacesuit_finish.wav",
+          "text": "Элемент скафандра добавлен в вашу коллекцию."
         }
       ]
     },
@@ -155,4 +185,206 @@
           "text": "Эта деталь стоит не на своём месте. Ориентируйтесь на полупрозрачный контур."
         },
         {
-          "key":
+          "key": "vostok_rocket_not_ready",
+          "filename": "vostok_rocket_not_ready.wav",
+          "text": "Сначала установите предыдущую часть ракеты."
+        },
+        {
+          "key": "vostok_rocket_booster_1_info",
+          "filename": "vostok_rocket_booster_1_info.wav",
+          "text": "Боковой блок первой ступени. Он крепится к центральной части ракеты и отделяется, когда отработает топливо."
+        },
+        {
+          "key": "vostok_rocket_booster_2_info",
+          "filename": "vostok_rocket_booster_2_info.wav",
+          "text": "Ещё один боковой блок первой ступени. Блоки расположены симметрично вокруг центральной части."
+        },
+        {
+          "key": "vostok_rocket_booster_3_info",
+          "filename": "vostok_rocket_booster_3_info.wav",
+          "text": "Третий боковой блок первой ступени. Вместе с остальными он создаёт основную тягу на старте."
+        },
+        {
+          "key": "vostok_rocket_booster_4_info",
+          "filename": "vostok_rocket_booster_4_info.wav",
+          "text": "Четвёртый боковой блок первой ступени. Все четыре блока нужно установить, прежде чем переходить ко второй ступени."
+        },
+        {
+          "key": "vostok_rocket_stage2_info",
+          "filename": "vostok_rocket_stage2_info.wav",
+          "text": "Вторая ступень. Она работает после первой и продолжает разгон ракеты."
+        },
+        {
+          "key": "vostok_rocket_stage3_info",
+          "filename": "vostok_rocket_stage3_info.wav",
+          "text": "Третья ступень. Она стоит над второй и отвечает за последний этап выхода на орбиту."
+        },
+        {
+          "key": "vostok_rocket_countdown",
+          "filename": "vostok_rocket_countdown.wav",
+          "text": "Обратный отсчёт начат. Десять, девять, восемь, семь, шесть, пять, четыре, три, два, один. Старт."
+        },
+        {
+          "key": "vostok_rocket_launch",
+          "filename": "vostok_rocket_launch.wav",
+          "text": "Старт! Ракета поднимается. Здесь мы показываем эффект старта."
+        },
+        {
+          "key": "vostok_rocket_finish",
+          "filename": "vostok_rocket_finish.wav",
+          "text": "Блок первой ступени добавлен в вашу коллекцию."
+        }
+      ]
+    },
+    {
+      "folder": "VostokShip",
+      "items": [
+        {
+          "key": "vostok_ship_intro",
+          "filename": "vostok_ship_intro.wav",
+          "text": "Перед вами кабина корабля Восток первый. Внутри находятся кресло космонавта, приборная панель и иллюминатор. Основное управление было автоматическим, а космонавт мог вмешаться вручную. Система ориентации держала корабль в нужном положении, а бортовая сеть питала приборы."
+        },
+        {
+          "key": "vostok_ship_q_orientation",
+          "filename": "vostok_ship_q_orientation.wav",
+          "text": "Зачем нужна ориентация? Корабль должен правильно располагаться относительно Земли, чтобы двигатели работали в нужном направлении."
+        },
+        {
+          "key": "vostok_ship_q_control",
+          "filename": "vostok_ship_q_control.wav",
+          "text": "Как управлялся корабль? Основное управление было автоматическим. Космонавт мог вмешаться вручную."
+        },
+        {
+          "key": "vostok_ship_q_seat",
+          "filename": "vostok_ship_q_seat.wav",
+          "text": "Почему кресло такое? Оно закреплено так, чтобы выдерживать перегрузки при старте и спуске, и снимало нагрузку с тела космонавта."
+        },
+        {
+          "key": "vostok_ship_enter",
+          "filename": "vostok_ship_enter.wav",
+          "text": "Вы в кабине корабля. Включите бортовую сеть тумблером на приборной панели."
+        },
+        {
+          "key": "vostok_ship_not_ready",
+          "filename": "vostok_ship_not_ready.wav",
+          "text": "Сначала включите предыдущую систему на панели."
+        },
+        {
+          "key": "vostok_ship_power_on",
+          "filename": "vostok_ship_power_on.wav",
+          "text": "Лампы загорелись. Питание подано на приборы."
+        },
+        {
+          "key": "vostok_ship_orient_on",
+          "filename": "vostok_ship_orient_on.wav",
+          "text": "Индикатор показывает положение корабля относительно горизонта."
+        },
+        {
+          "key": "vostok_ship_turn",
+          "filename": "vostok_ship_turn.wav",
+          "text": "Иллюминатор показывает Землю под другим углом. Так космонавт видел, как корабль поворачивается."
+        },
+        {
+          "key": "vostok_ship_finish",
+          "filename": "vostok_ship_finish.wav",
+          "text": "Ключ бортового питания добавлен в вашу коллекцию."
+        }
+      ]
+    },
+    {
+      "folder": "RD0109",
+      "items": [
+        {
+          "key": "rd0109_intro",
+          "filename": "rd0109_intro.wav",
+          "text": "Перед вами ракетный двигатель эр дэ ноль сто девять. Он работает на жидком топливе: горючее и окислитель подаются в камеру сгорания под давлением. Турбонасос создаёт давление для подачи топлива, а камера сгорания создаёт тягу. Сопло направляет газы назад, и ракета получает движение вперёд."
+        },
+        {
+          "key": "rd0109_q_components",
+          "filename": "rd0109_q_components.wav",
+          "text": "Зачем нужны два компонента топлива? Горючее горит, а окислитель обеспечивает горение там, где нет воздуха."
+        },
+        {
+          "key": "rd0109_q_turbopump",
+          "filename": "rd0109_q_turbopump.wav",
+          "text": "Что делает турбонасос? Он создаёт давление, которое нужно для подачи топлива в камеру. Без него двигатель не работал бы."
+        },
+        {
+          "key": "rd0109_q_nozzle",
+          "filename": "rd0109_q_nozzle.wav",
+          "text": "Почему сопло такое? Форма сопла помогает разогнать газы и получить больше тяги."
+        },
+        {
+          "key": "rd0109_fuel_open",
+          "filename": "rd0109_fuel_open.wav",
+          "text": "Горючее поступает в систему подачи. Синяя подсветка показывает путь топлива к камере."
+        },
+        {
+          "key": "rd0109_valve_open",
+          "filename": "rd0109_valve_open.wav",
+          "text": "Окислитель поступает в систему подачи. Оранжевая подсветка показывает его путь к камере."
+        },
+        {
+          "key": "rd0109_not_ready",
+          "filename": "rd0109_not_ready.wav",
+          "text": "Сначала откройте клапаны подачи топлива."
+        },
+        {
+          "key": "rd0109_ignite",
+          "filename": "rd0109_ignite.wav",
+          "text": "Турбонасос вращается, двигатель работает. Так выглядит запуск в разрезе."
+        },
+        {
+          "key": "rd0109_finish",
+          "filename": "rd0109_finish.wav",
+          "text": "Фрагмент камеры сгорания добавлен в вашу коллекцию."
+        }
+      ]
+    },
+    {
+      "folder": "Koshelkov",
+      "items": [
+        {
+          "key": "koshelkov_intro",
+          "filename": "koshelkov_intro.wav",
+          "text": "Перед вами рабочий стол конструктора Кошелькова, создателя двигателя эр дэ ноль сто девять. Здесь лежат детали и чертёж узла. Каждую деталь нужно поставить на своё место. Соберите схему сами, чтобы понять, как устроен узел."
+        },
+        {
+          "key": "koshelkov_q_drawing",
+          "filename": "koshelkov_q_drawing.wav",
+          "text": "Что на этом чертеже? Это схема узла двигателя. На ней показаны корпус, фланец, клапан и сопло."
+        },
+        {
+          "key": "koshelkov_q_precision",
+          "filename": "koshelkov_q_precision.wav",
+          "text": "Почему важна точная сборка? Каждая деталь влияет на работу узла. Если она стоит неправильно, поток топлива нарушится."
+        },
+        {
+          "key": "koshelkov_q_role",
+          "filename": "koshelkov_q_role.wav",
+          "text": "Что сделал Кошельков? Он участвовал в создании двигателя. Подробности о его вкладе лучше уточнить по официальным источникам."
+        },
+        {
+          "key": "koshelkov_part_ok",
+          "filename": "koshelkov_part_ok.wav",
+          "text": "Верно. Деталь на своём месте."
+        },
+        {
+          "key": "koshelkov_part_wrong",
+          "filename": "koshelkov_part_wrong.wav",
+          "text": "Попробуйте ещё раз. Посмотрите, куда подсвечивается место."
+        },
+        {
+          "key": "koshelkov_assembled",
+          "filename": "koshelkov_assembled.wav",
+          "text": "Схема собрана. Смотрите, как поток топлива проходит через узел."
+        },
+        {
+          "key": "koshelkov_finish",
+          "filename": "koshelkov_finish.wav",
+          "text": "Чертёж узла добавлен в вашу коллекцию."
+        }
+      ]
+    }
+  ]
+}

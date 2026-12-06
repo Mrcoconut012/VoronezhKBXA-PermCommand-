@@ -6,6 +6,7 @@ public static class GuideKeys
     public const string Pause = "pause";
     public const string Unknown = "unknown";
     public const string Collected = "collected";
+    public const string GameFinished = "game_finished";
 
     // Спутник-1
     public const string Sputnik1Intro = "sputnik1_intro";
@@ -14,16 +15,21 @@ public static class GuideKeys
     public const string Sputnik1QWhy = "sputnik1_q_why";
     public const string Sputnik1Pickup = "sputnik1_pickup";
     public const string Sputnik1Signal = "sputnik1_signal";
+    public const string Sputnik1Placed = "sputnik1_placed";
+    public const string Sputnik1PartWrong = "sputnik1_part_wrong";
+    public const string Sputnik1NotReady = "sputnik1_not_ready";
     public const string Sputnik1Finish = "sputnik1_finish";
 
-    // Гагарин
-    public const string GagarinIntro = "gagarin_intro";
-    public const string GagarinQDuration = "gagarin_q_duration";
-    public const string GagarinQReturn = "gagarin_q_return";
-    public const string GagarinQImportance = "gagarin_q_importance";
-    public const string GagarinTimelineTouch = "gagarin_timeline_touch";
-    public const string GagarinTimelineDone = "gagarin_timeline_done";
-    public const string GagarinFinish = "gagarin_finish";
+    // Скафандр (на месте экспоната Гагарина)
+    public const string SpacesuitIntro = "spacesuit_intro";
+    public const string SpacesuitQWhy = "spacesuit_q_why";
+    public const string SpacesuitQFlight = "spacesuit_q_flight";
+    public const string SpacesuitQReturn = "spacesuit_q_return";
+    public const string SpacesuitTimelineStart = "spacesuit_timeline_start";
+    public const string SpacesuitTimelineOrbit = "spacesuit_timeline_orbit";
+    public const string SpacesuitTimelineDone = "spacesuit_timeline_done";
+    public const string SpacesuitTimelineNotReady = "spacesuit_timeline_not_ready";
+    public const string SpacesuitFinish = "spacesuit_finish";
 
     // Ракета «Восток-1»
     public const string VostokRocketIntro = "vostok_rocket_intro";
@@ -49,6 +55,8 @@ public static class GuideKeys
     public const string VostokShipQOrientation = "vostok_ship_q_orientation";
     public const string VostokShipQControl = "vostok_ship_q_control";
     public const string VostokShipQSeat = "vostok_ship_q_seat";
+    public const string VostokShipEnter = "vostok_ship_enter";
+    public const string VostokShipNotReady = "vostok_ship_not_ready";
     public const string VostokShipPowerOn = "vostok_ship_power_on";
     public const string VostokShipOrientOn = "vostok_ship_orient_on";
     public const string VostokShipTurn = "vostok_ship_turn";
@@ -59,6 +67,7 @@ public static class GuideKeys
     public const string Rd0109QComponents = "rd0109_q_components";
     public const string Rd0109QTurbopump = "rd0109_q_turbopump";
     public const string Rd0109QNozzle = "rd0109_q_nozzle";
+    public const string Rd0109FuelOpen = "rd0109_fuel_open";
     public const string Rd0109ValveOpen = "rd0109_valve_open";
     public const string Rd0109NotReady = "rd0109_not_ready";
     public const string Rd0109Ignite = "rd0109_ignite";
@@ -76,13 +85,15 @@ public static class GuideKeys
 
     public static readonly string[] All =
     {
-        Greet, HelpMenu, Pause, Unknown, Collected,
+        Greet, HelpMenu, Pause, Unknown, Collected, GameFinished,
 
         Sputnik1Intro, Sputnik1QAntenna, Sputnik1QBeep, Sputnik1QWhy,
-        Sputnik1Pickup, Sputnik1Signal, Sputnik1Finish,
+        Sputnik1Pickup, Sputnik1Signal, Sputnik1Placed, Sputnik1PartWrong, Sputnik1NotReady,
+        Sputnik1Finish,
 
-        GagarinIntro, GagarinQDuration, GagarinQReturn, GagarinQImportance,
-        GagarinTimelineTouch, GagarinTimelineDone, GagarinFinish,
+        SpacesuitIntro, SpacesuitQWhy, SpacesuitQFlight, SpacesuitQReturn,
+        SpacesuitTimelineStart, SpacesuitTimelineOrbit, SpacesuitTimelineDone,
+        SpacesuitTimelineNotReady, SpacesuitFinish,
 
         VostokRocketIntro, VostokRocketQStages, VostokRocketQFairing, VostokRocketQSeparate,
         VostokRocketExplode, VostokRocketAssembled, VostokRocketPartWrong, VostokRocketNotReady,
@@ -91,10 +102,11 @@ public static class GuideKeys
         VostokRocketCountdown, VostokRocketLaunch, VostokRocketFinish,
 
         VostokShipIntro, VostokShipQOrientation, VostokShipQControl, VostokShipQSeat,
+        VostokShipEnter, VostokShipNotReady,
         VostokShipPowerOn, VostokShipOrientOn, VostokShipTurn, VostokShipFinish,
 
         Rd0109Intro, Rd0109QComponents, Rd0109QTurbopump, Rd0109QNozzle,
-        Rd0109ValveOpen, Rd0109NotReady, Rd0109Ignite, Rd0109Finish,
+        Rd0109FuelOpen, Rd0109ValveOpen, Rd0109NotReady, Rd0109Ignite, Rd0109Finish,
 
         KoshelkovIntro, KoshelkovQDrawing, KoshelkovQPrecision, KoshelkovQRole,
         KoshelkovPartOk, KoshelkovPartWrong, KoshelkovAssembled, KoshelkovFinish,

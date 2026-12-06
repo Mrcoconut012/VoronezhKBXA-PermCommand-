@@ -27,12 +27,13 @@ public class AssemblyPart : MonoBehaviour
             placed = true;
             transform.SetPositionAndRotation(correctSlot.position, correctSlot.rotation);
             exhibit.CompleteStep(partId);
-            GuideRobot.Instance?.Say("part_ok");
+            GuideRobot.Instance?.Say(GuideKeys.KoshelkovPartOk);      // деталь на месте
+            
         }
         else
         {
             transform.SetPositionAndRotation(homePos, homeRot);
-            GuideRobot.Instance?.Say("part_wrong");
+            GuideRobot.Instance?.Say(GuideKeys.KoshelkovPartWrong);   // деталь мимо
         }
     }
 }
